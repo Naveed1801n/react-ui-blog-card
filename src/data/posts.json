@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding the OSI Model",
+    "excerpt": "A layer-by-layer breakdown of how data travels across a network, from the physical wires to your browser.",
+    "category": "Networking",
+    "tags": ["OSI", "networking", "protocols"],
+    "author": "Aisha Khan",
+    "date": "2026-05-12",
+    "image": "https://picsum.photos/seed/osi/600/360",
+    "readTime": 6
+  },
+  {
+    "id": 2,
+    "title": "Divide and Conquer: Merge Sort Explained",
+    "excerpt": "Why merge sort guarantees O(n log n) time and how the divide-and-conquer strategy splits big problems into small ones.",
+    "category": "Algorithms",
+    "tags": ["sorting", "DAA", "recursion"],
+    "author": "Rahul Verma",
+    "date": "2026-05-18",
+    "image": "https://picsum.photos/seed/mergesort/600/360",
+    "readTime": 8
+  },
+  {
+    "id": 3,
+    "title": "Greedy Algorithms vs Dynamic Programming",
+    "excerpt": "Both pick the best choice at each step, but only one of them never looks back. Here's how to tell them apart.",
+    "category": "Algorithms",
+    "tags": ["greedy", "DP", "DAA"],
+    "author": "Rahul Verma",
+    "date": "2026-04-30",
+    "image": "https://picsum.photos/seed/greedy/600/360",
+    "readTime": 7
+  },
+  {
+    "id": 4,
+    "title": "TCP vs UDP: Choosing the Right Transport",
+    "excerpt": "Reliable but slower, or fast but lossy? A practical guide to picking a transport protocol for your application.",
+    "category": "Networking",
+    "tags": ["TCP", "UDP", "protocols"],
+    "author": "Aisha Khan",
+    "date": "2026-06-02",
+    "image": "https://picsum.photos/seed/tcpudp/600/360",
+    "readTime": 5
+  },
+  {
+    "id": 5,
+    "title": "Building a QR Code Reader in the Browser",
+    "excerpt": "Using jsQR and the getUserMedia API to scan QR codes live from a webcam feed, no server required.",
+    "category": "Web Dev",
+    "tags": ["javascript", "jsQR", "camera"],
+    "author": "Sneha Reddy",
+    "date": "2026-06-10",
+    "image": "https://picsum.photos/seed/qrcode/600/360",
+    "readTime": 9
+  },
+  {
+    "id": 6,
+    "title": "Hash Tables From Scratch in C",
+    "excerpt": "Implementing a dictionary with open addressing, a solid hash function, and careful memory management.",
+    "category": "C Programming",
+    "tags": ["C", "hash table", "memory"],
+    "author": "Karthik Rao",
+    "date": "2026-03-22",
+    "image": "https://picsum.photos/seed/hashtable/600/360",
+    "readTime": 10
+  },
+  {
+    "id": 7,
+    "title": "Backtracking: Solving the N-Queens Problem",
+    "excerpt": "A walkthrough of constraint checking, recursive placement, and pruning the search space for N-Queens.",
+    "category": "Algorithms",
+    "tags": ["backtracking", "DAA", "recursion"],
+    "author": "Meera Iyer",
+    "date": "2026-05-05",
+    "image": "https://picsum.photos/seed/nqueens/600/360",
+    "readTime": 8
+  },
+  {
+    "id": 8,
+    "title": "Switching Techniques: Circuit vs Packet",
+    "excerpt": "How dedicated paths and store-and-forward hops each shape latency, reliability, and cost in a network.",
+    "category": "Networking",
+    "tags": ["switching", "networking"],
+    "author": "Aisha Khan",
+    "date": "2026-04-14",
+    "image": "https://picsum.photos/seed/switching/600/360",
+    "readTime": 6
+  },
+  {
+    "id": 9,
+    "title": "Visualizing Merge Sort in the Terminal",
+    "excerpt": "Notes from a CS50 final project: rendering array splits and merges as animated ASCII bars in C.",
+    "category": "C Programming",
+    "tags": ["C", "CS50", "visualization"],
+    "author": "Karthik Rao",
+    "date": "2026-06-15",
+    "image": "https://picsum.photos/seed/visualizer/600/360",
+    "readTime": 7
+  }
+]
